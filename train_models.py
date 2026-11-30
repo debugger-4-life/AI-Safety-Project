@@ -72,3 +72,10 @@ for random_seed in range(40):
     random_forest_test_loss.append(test_loss_accuracy)
     
     print(f"Seed {random_seed + 1} has an accuracy of {test_loss_accuracy}")
+
+RESULTS = {
+    "rf": dict(models=random_forest_models, val_loss=random_forest_validation_loss,
+                test_loss=random_forest_test_loss, test_acc=random_forest_accuracies, scaled=True),
+    "mlp":  dict(models=mlp_models, val_loss=mlp_validation_loss,
+                test_loss=mlp_test_loss, test_acc=mlp_accuracies, scaled=False),
+}
